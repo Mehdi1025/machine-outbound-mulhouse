@@ -1,0 +1,6 @@
+.env
+resultats_campagne.json
+__pycache__/
+*.pyc
+.venv/
+venv/
